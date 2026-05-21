@@ -1,0 +1,8 @@
+{
+  "name": "no-shell-file-ops",
+  "description": "Blocks shell commands that read or edit files (sed, cat, xxd, od, sd, python -c). Hints agents to re-read files when Edit fails with stale strings.",
+  "version": "0.1.0",
+  "author": {
+    "name": "TonyWu20"
+  }
+}
